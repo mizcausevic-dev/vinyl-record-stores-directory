@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: system-ui, sans-serif;
+  --font-body: system-ui, sans-serif;
+}
+
+body {
+  background-color: #f3e9d8;
+  color: #1a1410;
+}
+
+/* Faint concentric-groove pattern, evoking a vinyl record surface, used as a
+   hero-section background texture in place of board-game-cafes' dice grid. */
+.bg-groove-rings {
+  background-image: repeating-radial-gradient(
+    circle at 88% -10%,
+    rgba(26, 20, 16, 0.07) 0px,
+    rgba(26, 20, 16, 0.07) 1px,
+    transparent 1px,
+    transparent 10px
+  );
+}
